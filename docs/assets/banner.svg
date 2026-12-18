@@ -1,15 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Alqasim's Articles: my own takes on AI, work and building with Claude">
-  <rect width="1280" height="400" fill="#0b0b0b"/>
-  <rect x="760" width="520" height="400" fill="#b8f5d0"/>
-  <text x="64" y="150" fill="#f4f4f4" font-family="Helvetica Neue, Arial, sans-serif" font-size="68" font-weight="700">Alqasim's</text>
-  <text x="64" y="228" fill="#f4f4f4" font-family="Helvetica Neue, Arial, sans-serif" font-size="68" font-weight="700">Articles</text>
-  <text x="64" y="292" fill="#a9a9a9" font-family="Helvetica Neue, Arial, sans-serif" font-size="26">My own takes on AI, work and building with Claude</text>
+  <rect width="1280" height="400" fill="#0f0d0a"/>
+  <rect x="760" width="520" height="400" fill="#16130e"/>
+  <rect x="760" width="1" height="400" fill="#3a332a"/>
+  <text x="64" y="150" fill="#f5ecd7" font-family="Georgia, Times New Roman, serif" font-size="70" font-weight="400">Alqasim's</text>
+  <text x="64" y="228" fill="#f5ecd7" font-family="Georgia, Times New Roman, serif" font-size="70" font-weight="400">Articles</text>
+  <text x="64" y="292" fill="#a89e8a" font-family="Helvetica Neue, Arial, sans-serif" font-size="26">My own takes on AI, work and building with Claude</text>
   <g font-family="Helvetica Neue, Arial, sans-serif">
-    <rect x="816" y="96" width="400" height="56" rx="28" fill="#0b0b0b"/>
-    <text x="848" y="133" fill="#b8f5d0" font-size="24" font-weight="600">1. My take, up front</text>
-    <rect x="816" y="172" width="400" height="56" rx="28" fill="#0b0b0b"/>
-    <text x="848" y="209" fill="#b8f5d0" font-size="24" font-weight="600">2. Why I think so</text>
-    <rect x="816" y="248" width="400" height="56" rx="28" fill="#0b0b0b"/>
-    <text x="848" y="285" fill="#b8f5d0" font-size="24" font-weight="600">3. What you can do</text>
+    <rect x="816" y="96" width="400" height="56" rx="28" fill="none" stroke="#d9b56f" stroke-width="2"/>
+    <text x="848" y="133" fill="#d9b56f" font-size="24" font-weight="600">1. My take, up front</text>
+    <rect x="816" y="172" width="400" height="56" rx="28" fill="none" stroke="#d9b56f" stroke-width="2"/>
+    <text x="848" y="209" fill="#d9b56f" font-size="24" font-weight="600">2. Why I think so</text>
+    <rect x="816" y="248" width="400" height="56" rx="28" fill="none" stroke="#d9b56f" stroke-width="2"/>
+    <text x="848" y="285" fill="#d9b56f" font-size="24" font-weight="600">3. What you can do</text>
   </g>
 </svg>

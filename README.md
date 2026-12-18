@@ -1,13 +1,13 @@
 <p align="center"><img src="docs/assets/banner.svg" alt="Alqasim's Articles: my own takes on AI, work and building with Claude" width="100%"></p>
 
 <p align="center">
-  <a href="https://alqasim91.github.io/alqasim-articles/"><img src="https://img.shields.io/badge/Open%20the%20visual%20pages-0b0b0b?style=for-the-badge" alt="Open the visual pages"></a>
+  <a href="https://alqasim91.github.io/alqasim-articles/"><img src="https://img.shields.io/badge/Open%20the%20visual%20pages-0f0d0a?style=for-the-badge" alt="Open the visual pages"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-1-0b0b0b" alt="1 article">
-  <img src="https://img.shields.io/badge/written%20by-Alqasim%20Shabana-b8f5d0" alt="Written by Alqasim Shabana">
-  <img src="https://img.shields.io/badge/license-CC%20BY%204.0-58a08c" alt="License CC BY 4.0">
+  <img src="https://img.shields.io/badge/articles-1-0f0d0a" alt="1 article">
+  <img src="https://img.shields.io/badge/written%20by-Alqasim%20Shabana-d9b56f" alt="Written by Alqasim Shabana">
+  <img src="https://img.shields.io/badge/license-CC%20BY%204.0-a9812e" alt="License CC BY 4.0">
 </p>
 
 # Alqasim's Articles

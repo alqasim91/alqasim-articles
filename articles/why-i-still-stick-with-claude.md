@@ -18,6 +18,9 @@ Claude was my benchmark, especially after the [5.5 family started rolling out](h
 
 ## The Apple Parallel
 
+> *“Things are packages of emphasis.”*  
+> — Steve Jobs, D8 conference, 2010
+
 This is the part Apple gets right. You can look at a competing phone with a better feature and still prefer the iPhone. You're judging how the phone, the Mac, and the apps work together every day. You don't rip out the whole setup because something else does one job better.
 
 That's what I see Anthropic doing with Claude. There's [Docs and Design](https://claude.com/changelog/docs-slides-design-out-of-beta), [Motion](https://claude.com/changelog/claude-dashboards-and-motion-beta), and [Duet](https://claude.com/resources/articles/claude-duet). When I need a document, I can work on it inside Claude. When I need an animated explanation, Motion gives me a way to make it without setting up a separate production workflow. These tools start with a job I actually need done and put Claude to work on it.
