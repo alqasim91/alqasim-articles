@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}} · Alqasim's Articles</title>
+<meta name="description" content="{{Your take in one sentence.}}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#0b0b0b,#f4f4f4);--soft:light-dark(#555,#a9a9a9);--line:light-dark(#e4e4e4,#262626);--mint:#b8f5d0;--mintInk:#0b0b0b;--acc:light-dark(#0b0b0b,#b8f5d0)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:52px;font-size:14px}
+.top a{font-weight:600;text-decoration:none}.top span{color:var(--soft)}
+header.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:72vh}
+.left{padding:48px 40px 40px max(20px,calc((100vw - 1240px)/2 + 20px));display:flex;flex-direction:column;justify-content:center;gap:20px}
+.left h1{font-size:clamp(32px,5vw,52px)}
+.src{color:var(--soft);font-size:15px;margin:0}
+.lead{font-size:18px;max-width:34em;margin:0}
+.right{background:var(--mint);color:var(--mintInk);padding:48px max(20px,calc((100vw - 1240px)/2 + 20px)) 40px 40px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.right h2{font-size:clamp(20px,2.4vw,24px);text-transform:uppercase;letter-spacing:.06em}
+.take{font-family:"Space Grotesk",sans-serif;font-size:clamp(24px,3.2vw,36px);line-height:1.2;margin:0;max-width:22em}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{background:#0b0b0b;color:#b8f5d0;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
+input:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 32px}
+.item{border-top:6px solid var(--mint);padding-top:14px}
+.item .n{font-family:"Space Grotesk",sans-serif;font-size:14px;color:var(--soft);display:block;margin-bottom:4px}
+.item h3{font-size:20px;margin-bottom:6px}
+.item p{margin:0;color:var(--soft)}
+.counter{font-family:"Space Grotesk",sans-serif;font-size:clamp(20px,2.6vw,26px);line-height:1.3;max-width:34em;margin:0;border-left:6px solid var(--line);padding-left:18px}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.list li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+.list input{width:24px;height:24px;margin:2px 10px;accent-color:#0b0b0b}
+.list b{font-family:"Space Grotesk",sans-serif;font-size:19px;display:block}
+.list span{color:var(--soft)}
+.list li.done b{text-decoration:line-through;opacity:.6}
+.count{font-size:15px;color:var(--soft);margin:-12px 0 16px}
+footer{padding:28px 0 48px;color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+footer p{margin:0 0 6px}
+@media(max-width:820px){header.hero{grid-template-columns:minmax(0,1fr)}.left,.right{padding:36px 20px}}
+</style></head><body>
+
+<nav class="top" aria-label="Site"><div class="wrap"><a href="../../">&larr; All articles</a><span>Alqasim's Articles</span></div></nav>
+
+<header class="hero">
+  <div class="left">
+    <p class="src">By Alqasim Shabana · {{DATE}} · {{N}} min read</p>
+    <h1>{{TITLE}}</h1>
+    <p class="lead">{{The short version, in two sentences.}}</p>
+  </div>
+  <div class="right">
+    <h2>My take</h2>
+    <p class="take">{{Your take in one or two sentences, same as the article.}}</p>
+    <ul class="tags">{{<li>AI</li><li>work</li>}}</ul>
+  </div>
+</header>
+
+<section><div class="wrap">
+  <h2>Why I think so</h2>
+  <div class="grid" id="points"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Where I could be wrong</h2>
+  <p class="counter">{{The strongest case against your view, in one or two sentences.}}</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>What to do with this</h2>
+  <p class="count" id="count"></p>
+  <ul class="list" id="todo"></ul>
+</div></section>
+
+<footer><div class="wrap">
+  <p>Read the full article: <a href="https://github.com/alqasim91/alqasim-articles/blob/main/articles/{{SLUG}}.md">on GitHub</a>. Disagree? <a href="https://github.com/alqasim91/alqasim-articles/issues">Open an issue</a>.</p>
+  <p>Personal opinion, not my employer's or my clients'. Written by Alqasim Shabana. CC BY 4.0.</p>
+</div></footer>
+
+<script>
+{
+const points=[
+ ["{{Reason}}","{{One or two plain sentences.}}"]
+];
+const todo=[
+ ["{{Step}}","{{What to do and why.}}"]
+];
+const KEY="aa-{{SLUG}}";
+const $=id=>document.getElementById(id);
+$("points").innerHTML=points.map(([h,p],i)=>`<div class="item"><span class="n">${String(i+1).padStart(2,"0")}</span><h3>${h}</h3><p>${p}</p></div>`).join("");
+let done={};try{done=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+const draw=()=>{
+ $("todo").innerHTML=todo.map(([h,p],i)=>`<li class="${done[i]?"done":""}"><input type="checkbox" id="t${i}" ${done[i]?"checked":""}><label for="t${i}"><b>${h}</b><span>${p}</span></label></li>`).join("");
+ const n=Object.values(done).filter(Boolean).length;
+ $("count").textContent=`${n} of ${todo.length} done`;
+};
+draw();
+$("todo").addEventListener("change",e=>{const i=e.target.id.slice(1);done[i]=e.target.checked;try{localStorage.setItem(KEY,JSON.stringify(done))}catch(x){}draw();$("t"+i).focus()});
+}
+</script>
+</body></html>
