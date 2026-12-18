@@ -42,7 +42,7 @@ The visual home page reads this file, so the article shows up there on its own o
 
 ## 5. Add the README row
 
-Replace the *First article coming soon* row (or add a new row at the top of the table) in [README.md](README.md):
+Add a new row at the top of the table in [README.md](README.md):
 
 ```markdown
 | **[<title>](articles/<slug>.md)**<br><sub>Dec 20, 2026 · 5 min read</sub> | <your take in one sentence> | [Article](articles/<slug>.md) · [Visual page](https://alqasim91.github.io/alqasim-articles/articles/<slug>/) |

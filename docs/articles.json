@@ -1,5 +1,21 @@
 {
   "about": "Articles by Alqasim Shabana in this repository. One entry per article, newest first. The visual home page lists every entry whose status is published.",
   "author": "Alqasim Shabana",
-  "articles": []
+  "articles": [
+    {
+      "slug": "why-i-still-stick-with-claude",
+      "title": "Why I Still Stick With Claude",
+      "published": "2026-12-18",
+      "reading_minutes": 3,
+      "tags": [
+        "AI",
+        "Claude",
+        "Workflows"
+      ],
+      "one_line": "Give me a better way to finish the whole job and I'll switch. Until then, I just change the parts that make sense.",
+      "article_file": "articles/why-i-still-stick-with-claude.md",
+      "page": "https://alqasim91.github.io/alqasim-articles/articles/why-i-still-stick-with-claude/",
+      "status": "published"
+    }
+  ]
 }

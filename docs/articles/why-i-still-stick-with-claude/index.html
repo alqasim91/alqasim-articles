@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why I Still Stick With Claude · Alqasim's Articles</title>
+<meta name="description" content="Give me a better way to finish the whole job and I'll switch. Until then, I just change the parts that make sense.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#0b0b0b,#f4f4f4);--soft:light-dark(#555,#a9a9a9);--line:light-dark(#e4e4e4,#262626);--mint:#b8f5d0;--mintInk:#0b0b0b;--acc:light-dark(#0b0b0b,#b8f5d0)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:52px;font-size:14px}
+.top a{font-weight:600;text-decoration:none}.top span{color:var(--soft)}
+header.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:72vh}
+.left{padding:48px 40px 40px max(20px,calc((100vw - 1240px)/2 + 20px));display:flex;flex-direction:column;justify-content:center;gap:20px}
+.left h1{font-size:clamp(32px,5vw,52px)}
+.src{color:var(--soft);font-size:15px;margin:0}
+.lead{font-size:18px;max-width:34em;margin:0}
+.right{background:var(--mint);color:var(--mintInk);padding:48px max(20px,calc((100vw - 1240px)/2 + 20px)) 40px 40px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.right h2{font-size:clamp(20px,2.4vw,24px);text-transform:uppercase;letter-spacing:.06em}
+.take{font-family:"Space Grotesk",sans-serif;font-size:clamp(24px,3.2vw,36px);line-height:1.2;margin:0;max-width:22em}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{background:#0b0b0b;color:#b8f5d0;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
+input:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 32px}
+.item{border-top:6px solid var(--mint);padding-top:14px}
+.item .n{font-family:"Space Grotesk",sans-serif;font-size:14px;color:var(--soft);display:block;margin-bottom:4px}
+.item h3{font-size:20px;margin-bottom:6px}
+.item p{margin:0;color:var(--soft)}
+.counter{font-family:"Space Grotesk",sans-serif;font-size:clamp(20px,2.6vw,26px);line-height:1.3;max-width:34em;margin:0;border-left:6px solid var(--line);padding-left:18px}
+
+.cover{padding:40px 0;border-top:1px solid var(--line)}
+.cover img{width:100%;height:auto;border-radius:18px;display:block}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.co{border:1px solid var(--line);border-radius:16px;padding:20px}
+.co.us{background:var(--mint);color:var(--mintInk);border-color:var(--mint)}
+.co .who{font-family:"Space Grotesk",sans-serif;font-size:22px;font-weight:700;margin:0 0 8px}
+.co p{margin:0}
+.co.us p{color:var(--mintInk)}
+.counter + .counter{margin-top:18px}
+.full{max-width:42em}
+.full h3{font-size:24px;margin:32px 0 10px}
+.full p{margin:0 0 14px;font-size:17px}
+.full a{text-decoration-thickness:1px;text-underline-offset:3px}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.list li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+.list input{width:24px;height:24px;margin:2px 10px;accent-color:#0b0b0b}
+.list b{font-family:"Space Grotesk",sans-serif;font-size:19px;display:block}
+.list span{color:var(--soft)}
+.list li.done b{text-decoration:line-through;opacity:.6}
+.count{font-size:15px;color:var(--soft);margin:-12px 0 16px}
+footer{padding:28px 0 48px;color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+footer p{margin:0 0 6px}
+@media(max-width:820px){header.hero{grid-template-columns:minmax(0,1fr)}.left,.right{padding:36px 20px}}
+</style></head><body>
+
+<nav class="top" aria-label="Site"><div class="wrap"><a href="../../">&larr; All articles</a><span>Alqasim's Articles</span></div></nav>
+
+<header class="hero">
+  <div class="left">
+    <p class="src">By Alqasim Shabana · December 18, 2026 · 3 min read</p>
+    <h1>Why I Still Stick With Claude</h1>
+    <p class="lead">If the alternatives to Claude keep getting this good, why do I still stick with it? Claude isn't my automatic first pick for every task anymore. That still doesn't make me want to leave.</p>
+  </div>
+  <div class="right">
+    <h2>My take</h2>
+    <p class="take">Give me a better way to finish the whole job and I'll switch. Until then, I just change the parts that make sense.</p>
+    <ul class="tags"><li>AI</li><li>Claude</li><li>Workflows</li></ul>
+  </div>
+</header>
+
+<div class="cover"><div class="wrap">
+  <img src="cover.jpg" width="1672" height="941" alt="Why I still stick with Claude: ChatGPT for computer use, Gemini for building, Claude as a connected ecosystem">
+</div></div>
+
+<section><div class="wrap">
+  <h2>Where each company wants the work to happen</h2>
+  <div class="three">
+    <div class="co"><p class="who">Google</p><p>Builds around the development environment.</p></div>
+    <div class="co"><p class="who">OpenAI</p><p>Reaches into the apps I already have.</p></div>
+    <div class="co us"><p class="who">Anthropic</p><p>Gives me more reasons to stay inside Claude from first idea to finished result.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Why I stay</h2>
+  <div class="grid" id="points"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>What would make me switch</h2>
+  <p class="counter">Give me a better way to finish the whole job and I'll switch.</p>
+  <p class="counter">I still care about cost. If I'm paying more, the experience has to justify it.</p>
+</div></section>
+
+<section><div class="wrap full">
+  <h2>The full article</h2>
+  <p>If the alternatives to Claude keep getting this good, <strong>why do I still stick with it?</strong></p>
+  <p>Claude was my benchmark, especially after the <a href="https://claude.com/changelog/claude-opus-5-5">5.5 family started rolling out</a>. Then Google dropped <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-Hydrogen/">Gemini 4 Hydrogen</a> and <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/">Neon</a>, and OpenAI followed with <a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.3 Astra</a> and <a href="https://openai.com/index/meet-skydive/">Skydive</a>. Claude isn't my automatic first pick for every task anymore. That still doesn't make me want to leave.</p>
+  <h3>The Apple Parallel</h3>
+  <p>This is the part Apple gets right. You can look at a competing phone with a better feature and still prefer the iPhone. You're judging how the phone, the Mac, and the apps work together every day. You don't rip out the whole setup because something else does one job better.</p>
+  <p>That's what I see Anthropic doing with Claude. There's <a href="https://claude.com/changelog/docs-slides-design-out-of-beta">Docs and Design</a>, <a href="https://claude.com/changelog/claude-dashboards-and-motion-beta">Motion</a>, and <a href="https://claude.com/resources/articles/claude-duet">Duet</a>. When I need a document, I can work on it inside Claude. When I need an animated explanation, Motion gives me a way to make it without setting up a separate production workflow. These tools start with a job I actually need done and put Claude to work on it.</p>
+  <p>Anthropic didn't stop shipping models. <a href="https://www.anthropic.com/claude/fable">Fable 5.2 came out in November</a>. And Anthropic started as a <a href="https://www.anthropic.com/news/core-views-on-ai-safety">safety-focused research lab</a>, not an enterprise software company. But its enterprise focus shows: a strong model is only useful to a team if it fits into the work they do every day.</p>
+  <h3>Where the Work Happens</h3>
+  <p>Google and OpenAI see this too. I use <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/">Antigravity</a> because it helps me organize the work, not just because Gemini codes well. Skydive lets ChatGPT work in the apps I already use on my Mac, without moving the whole job into a chat.</p>
+  <p>The real difference is where each company wants the work to happen. Google builds around the development environment. OpenAI reaches into the apps I already have. Anthropic gives me more reasons to stay inside Claude from first idea to finished result.</p>
+  <h3>So am I stuck with Claude?</h3>
+  <p>When I design a workflow, I can give Neon the build and keep Claude on the review. If Neon is better for that step, I use it. I don't have to rebuild the entire workflow just because I found a stronger builder for one piece.</p>
+  <p>I still care about cost. If I'm paying more, the experience has to justify it. What I'm comparing is the total cost of getting the work done, including the time I spend moving files, re-explaining context, or checking results I can't use yet. That's why the Apple comparison still holds. I can see where a competitor is ahead and still prefer the overall solution.</p>
+  <p>Give me a better way to finish the whole job and I'll switch. Until then, I just change the parts that make sense.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <p>Text version: <a href="https://github.com/alqasim91/alqasim-articles/blob/main/articles/why-i-still-stick-with-claude.md">on GitHub</a>. Disagree? <a href="https://github.com/alqasim91/alqasim-articles/issues">Open an issue</a>.</p>
+  <p>Personal opinion, not my employer's or my clients'. Written by Alqasim Shabana. CC BY 4.0.</p>
+</div></footer>
+
+<script>
+{
+const points=[
+ ["The Apple parallel","You don't rip out the whole setup because something else does one job better."],
+ ["Tools that start with a job","These tools start with a job I actually need done and put Claude to work on it."],
+ ["Swap a part, not the workflow","I can give Neon the build and keep Claude on the review. I don't have to rebuild the entire workflow just because I found a stronger builder for one piece."],
+ ["Total cost, not price","What I'm comparing is the total cost of getting the work done, including the time I spend moving files, re-explaining context, or checking results I can't use yet."]
+];
+const $=id=>document.getElementById(id);
+$("points").innerHTML=points.map(([h,p],i)=>`<div class="item"><span class="n">${String(i+1).padStart(2,"0")}</span><h3>${h}</h3><p>${p}</p></div>`).join("");
+}
+</script>
+</body></html>

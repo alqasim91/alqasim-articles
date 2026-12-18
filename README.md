@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/articles-0-0b0b0b" alt="0 articles">
+  <img src="https://img.shields.io/badge/articles-1-0b0b0b" alt="1 article">
   <img src="https://img.shields.io/badge/written%20by-Alqasim%20Shabana-b8f5d0" alt="Written by Alqasim Shabana">
   <img src="https://img.shields.io/badge/license-CC%20BY%204.0-58a08c" alt="License CC BY 4.0">
 </p>
@@ -30,7 +30,7 @@ Newest first.
 
 | Article | My take in one line | Read |
 |---|---|---|
-| *First article coming soon* | | |
+| **[Why I Still Stick With Claude](articles/why-i-still-stick-with-claude.md)**<br><sub>Dec 18, 2026 · 3 min read</sub> | Give me a better way to finish the whole job and I'll switch. Until then, I just change the parts that make sense. | [Article](articles/why-i-still-stick-with-claude.md) · [Visual page](https://alqasim91.github.io/alqasim-articles/articles/why-i-still-stick-with-claude/) |
 
 ## How each article is laid out
 
